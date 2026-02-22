@@ -1,0 +1,2 @@
+I was surprised by how much the pity system changed the results, especially in Tier 0, where it made weak items stronger than they should be. Some combinations also felt weird at first, like low-quality prefixes showing up with very powerful effects. I fixed that by limiting low-tier rolls at higher rarities and making certain item types prefer certain effects. That made the results feel more consistent and intentional. If I kept working on this, I would add more rules so different formula types feel even more unique. 
+
